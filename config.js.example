@@ -1,0 +1,16 @@
+// VISCOFAN - Configuração Supabase
+// INSTRUÇÕES:
+// 1. Copie este arquivo e renomeie para "config.js"
+// 2. Preencha com suas credenciais do Supabase
+// 3. Faça upload do config.js para seu servidor (NÃO faça commit no Git)
+
+const CONFIG = {
+  // URL do seu projeto Supabase (encontre em Settings > General)
+  SUPABASE_URL: "https://SEU-PROJETO-ID.supabase.co",
+
+  // Chave ANON pública (encontre em Settings > API Keys > Publishable key)
+  SUPABASE_ANON: "sb_publicXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+
+  // Número mínimo de respondentes para exibir dados da pesquisa (por segurança)
+  MIN_RESPONDENTES: 5
+};
